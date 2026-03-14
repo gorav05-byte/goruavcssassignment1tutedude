@@ -1,0 +1,33 @@
+body{
+    background-color: lightgrey;
+}
+
+.head{
+    color: darkblue;
+}
+
+#biglime{
+    color: red;
+    background-color: green;
+}
+
+p{
+
+}
+
+p{
+    color: white;
+}
+
+#para{
+    color: green;
+    font-size: 20px;
+}
+
+ul > li{
+    color: red;
+}
+
+span{
+    color: blue;
+}
